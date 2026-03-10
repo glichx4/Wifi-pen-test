@@ -1,0 +1,27 @@
+# WiFi Penetration Testing
+
+This repository contains a comprehensive set of resources and frameworks for performing WiFi penetration testing. The structure is organized into multiple directories covering reconnaissance, scanning, cracking, exploitation, payloads, tools, reports, and scripts.
+
+## Table of Contents
+- [Reconnaissance](#reconnaissance)
+- [Scanning](#scanning)
+- [Cracking](#cracking)
+- [Exploitation](#exploitation)
+- [Payloads](#payloads)
+- [Tools](#tools)
+- [Reports](#reports)
+- [Scripts](#scripts)
+
+## Getting Started
+1. Clone the repository: `git clone https://github.com/glichx4/wifi-pen-test.git`
+2. Navigate into the directory: `cd wifi-pen-test`
+3. Follow setup instructions in each directory.
+
+## Methodologies
+Outline of standard methodologies in WiFi penetration testing.
+
+## Legal Disclaimer
+Ensure that you have permission to test any network before proceeding with any penetration testing activities.
+
+## Tools Reference
+Overview of the tools used and links to their official documentation.
